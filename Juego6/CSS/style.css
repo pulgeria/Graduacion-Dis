@@ -1,0 +1,219 @@
+.backgroundDIS1{
+    position: fixed;
+height: 110vh;
+width:100vw;
+margin: 0%;
+z-index: 0;
+top:0%;
+left: 0%;
+}
+
+#btnDisG{
+   width:15vh;
+   display: block;
+   position: absolute;
+   top: 28vh; 
+   left: 10vw;
+   cursor: pointer;
+}
+
+.diploma1{
+    position: absolute;
+    height: 30.8vh;
+    width: 29vw;
+   border: 5px solid rgb(152, 193, 244); 
+   left: 42.9vw;
+   top: 62.4vh;
+   transform: rotate(3deg) skewX(-4deg);
+   opacity: 0;
+}
+
+.diploma1:hover{
+opacity: 1;
+}
+
+#diplomaFake1{
+    position: absolute;
+    height: 87vh;
+    top: 10vh;
+    left: 12.5vw;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.3s ease;
+}
+
+#diplomaFake2{
+    position: absolute;
+    height: 87vh;
+    top: 10vh;
+    left: 12.5vw;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.3s ease;
+}
+
+#diplomaReal{
+    position: absolute;
+    height: 87vh;
+    top: 10vh;
+    left: 12.5vw;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.3s ease;
+}
+
+#der{
+    position: absolute;
+    height: 36vh;
+    top: 40vh;
+    left: 87vw;
+    opacity: 0;
+    pointer-events: none;
+    cursor: pointer;
+}
+
+#izq{
+    position: absolute;
+    height: 36vh;
+    top: 40vh;
+    left:-2vw;
+    opacity: 0;
+    pointer-events: none;
+    cursor: pointer;
+}
+
+#der2{
+    position: absolute;
+    height: 36vh;
+    top: 40vh;
+    left: 87vw;
+    opacity: 0;
+    pointer-events: none;
+    cursor: pointer;
+}
+
+#izq2{
+    position: absolute;
+    height: 36vh;
+    top: 40vh;
+    left:-2vw;
+    opacity: 0;
+    pointer-events: none;
+    cursor: pointer;
+}
+
+.decision1{
+    position: absolute;
+    height: 86.5vh;
+    width: 74.3vw;
+   border: 5px solid rgb(152, 193, 244); 
+   left: 12.5vw;
+   top: 10vh;
+   opacity: 0;
+   pointer-events: none;
+   cursor: pointer;
+}
+
+.decision1.active:hover {
+    opacity: 1;
+}
+
+.decision1.active{
+  pointer-events: auto;
+}
+
+.decision2{
+    position: absolute;
+    height: 86.5vh;
+    width: 74.3vw;
+   border: 5px solid rgb(152, 193, 244); 
+   left: 12.5vw;
+   top: 10vh;
+   opacity: 0;
+   pointer-events: none;
+   cursor: pointer;
+}
+
+.decision2.active:hover {
+    opacity: 1;
+}
+
+.decision2.active{
+  pointer-events: auto;
+}
+
+.decision3{
+    position: absolute;
+    height: 86.5vh;
+    width: 74.3vw;
+   border: 5px solid rgb(152, 193, 244); 
+   left: 12.5vw;
+   top: 10vh;
+   opacity: 0;
+   pointer-events: none;
+   cursor: pointer;
+}
+
+.decision3.active:hover {
+    opacity: 1;
+}
+
+.decision3.active{
+  pointer-events: auto;
+}
+
+#respuestaCONF {
+  position: absolute;
+  top: 28%;
+  background-color: rgb(244, 208, 194);
+  border-style: solid;
+  left: 50%;
+  transform: translateX(-50%);
+  padding: 20px;
+  border-radius: 10px;
+  height: 45vh;
+  width: 40vw;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  pointer-events: none;
+}
+
+#YESS{
+    position: absolute;
+    top: 16%;
+    left: 30%;
+    height: 45vh;
+    opacity: 0;
+    pointer-events: none;
+}
+
+#NAUR{
+    position: absolute;
+    top: 9%;
+    left: 28%;
+    height: 50vh;
+    opacity: 0;
+    pointer-events: none;
+}
+
+#trabajoCO{
+    text-align: center;
+font-family: "Space Grotesk", sans-serif;
+  font-size: 25px;
+line-height: 1.6;
+opacity: 0;
+pointer-events: none;
+}
+
+#trabajoINC{
+    position: absolute;
+    text-align: center;
+    top: 4vh;
+    left: 1vw;
+    right:1vw;
+font-family: "Space Grotesk", sans-serif;
+  font-size: 25px;
+line-height: 1.6;
+opacity: 0;
+pointer-events: none;
+}
